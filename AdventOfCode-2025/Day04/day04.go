@@ -9,7 +9,7 @@ import (
 )
 
 func main() {
-	fmt.Println("Day03")
+	fmt.Println("Day04")
 	// inputTxt := "test-input.txt"
 	inputTxt := "input.txt"
 	dat, err := os.ReadFile(inputTxt)
